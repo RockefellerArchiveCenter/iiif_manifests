@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.8](https://github.com/RockefellerArchiveCenter/iiif_manifests/compare/v1.0.7...v1.0.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([812430f](https://github.com/RockefellerArchiveCenter/iiif_manifests/commit/812430f8007e7c0e4a870a87021cfe39af175d62))
+* **deps:** Scheduled dependency updates ([812430f](https://github.com/RockefellerArchiveCenter/iiif_manifests/commit/812430f8007e7c0e4a870a87021cfe39af175d62))
+* **deps:** Scheduled dependency updates ([792637d](https://github.com/RockefellerArchiveCenter/iiif_manifests/commit/792637d28362a1605862104e9e987cd194d7c51c))
+* **deps:** Scheduled dependency updates ([792637d](https://github.com/RockefellerArchiveCenter/iiif_manifests/commit/792637d28362a1605862104e9e987cd194d7c51c))
+* **deps:** Scheduled dependency updates ([6526bac](https://github.com/RockefellerArchiveCenter/iiif_manifests/commit/6526bac32ac527379e169e3f625eefbf91710508))
+
 ## [1.0.7](https://github.com/RockefellerArchiveCenter/iiif_manifests/compare/v1.0.6...v1.0.7) (2026-11-19)
 
 
